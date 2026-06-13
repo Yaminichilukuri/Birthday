@@ -1,0 +1,1 @@
+const photos=['assets/photo1.jpg', 'assets/photo2.jpg', 'assets/photo3.jpg', 'assets/photo4.jpg', 'assets/photo5.webp', 'assets/photo6.jpg']; const slider=document.getElementById('slider'); photos.forEach((p,i)=>{let d=document.createElement('div'); d.className='slide zoom'; d.style.backgroundImage=`url(${p})`; d.style.animationDelay=`${i*4}s,${i*4}s`; slider.appendChild(d);});
